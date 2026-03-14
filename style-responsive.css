@@ -1,0 +1,207 @@
+@media only screen and (max-width:600px) and (max-height:600px){
+    body{
+        background-image:url("./img/animated/pics1.1.gif");
+    }
+    .text1{
+        display: block;
+    }
+    .text2{
+        display: none;
+    }
+    .text3{
+        display: none;
+    }
+    .text4{
+        display: none;
+    }
+    .text5{
+        display: none;
+    }
+    .text6{
+        display: none;
+    }
+    .text7{
+        display: none;
+    }
+    .text8{
+        display: none;
+    }
+    
+}
+@media only screen and (min-width:600px) and (max-height:600px){
+    body{
+        background-image:url("./img/animated/scene2.1.gif");
+    }
+    .text1{
+        display: none;
+    }
+    .text2{
+        display: block;
+    }
+    .text3{
+        display: none;
+    }
+    .text4{
+        display: none;
+    }
+    .text5{
+        display: none;
+    }
+    .text6{
+        display: none;
+    }
+    .text7{
+        display: none;
+    }
+    .text8{
+        display: none;
+    }
+    
+}
+@media only screen and (min-width:1000px)and(min-height:800px)and (max-height:900px){
+    body{
+        background-image:url("./img/animated/scene4.1.gif");
+    }
+    .text1{
+        display: none;
+    }
+    .text2{
+        display: none;
+    }
+    .text3{
+        display: none
+    }
+    .text4{
+        display: block
+    }
+    .text5{
+        display: none;
+    }
+    .text6{
+        display: none;
+    }
+    .text7{
+        display: none;
+    }
+    .text8{
+        display: none;
+    }
+}
+
+@media only screen and (max-width:800px) and (min-height:700px){
+    body{
+        background-image:url("./img/animated/scene5.1.gif");
+    }
+    .text1{
+        display: none;
+    }
+    .text2{
+        display: none;
+    }
+    .text3{
+        display: none;
+    }
+    .text4{
+        display: none;
+    }
+    .text5{
+        display: block;
+    }
+    .text6{
+        display: none;
+    }
+    .text7{
+        display: none;
+    }
+    .text8{
+        display: none;
+    }
+}
+@media only screen and (min-width:1000px) and (min-height:600px)and (max-height:800px){
+    body{
+        background-image:url("./img/animated/scene6.1.gif");
+    }
+    .text1{
+        display: none;
+    }
+    .text2{
+        display: none;
+    }
+    .text3{
+        display: none;
+    }
+    .text4{
+        display: none;
+    }
+    .text5{
+        display: none;
+    }
+    .text6{
+        display: block;
+    }
+    .text7{
+        display: none;
+    }
+    .text8{
+        display: none;
+    }
+    
+}
+@media only screen and (min-width:1000px) and (max-width:1200px) and (max-height:600px){
+    body{
+        background-image:url("./img/animated/scene7.1.gif");
+    }
+    .text1{
+        display: none;
+    }
+    .text2{
+        display: none;
+    }
+    .text3{
+        display: none;
+    }
+    .text4{
+        display: none;
+    }
+    .text5{
+        display: none;
+    }
+    .text6{
+        display: none;
+    }
+    .text7{
+        display: block;
+    }
+    .text8{
+        display:none;
+    }
+}
+@media only screen and (min-width:1200px)and (max-width:1400px) and (max-height:800px){
+    body{
+        background-image:url("./img/animated/scene8.1.gif");
+    }
+    .text1{
+        display: none;
+    }
+    .text2{
+        display: none;
+    }
+    .text3{
+        display: none;
+    }
+    .text4{
+        display: none;
+    }
+    .text5{
+        display: none;
+    }
+    .text6{
+        display: none;
+    }
+    .text7{
+        display: none
+    }
+    .text8{
+        display: block;
+    }
+}
